@@ -17,13 +17,11 @@ body {
 }
 
 nav {
-  background: linear-gradient(
-    90deg,
-    var(--black) 0%,
-    var(--nav_background) 20%,
-    var(--nav_background) 80%,
-    var(--black) 100%
-  );
+  background: linear-gradient(90deg,
+      var(--black) 0%,
+      var(--nav_background) 20%,
+      var(--nav_background) 80%,
+      var(--black) 100%);
   height: 90px;
   display: flex;
   align-items: center;
@@ -229,7 +227,7 @@ nav button {
   cursor: pointer;
 }
 
-.mt_fuji{
+.mt_fuji {
   position: relative;
   height: 600px;
   background-image: url("images/mt_fuji.png");
@@ -239,7 +237,7 @@ nav button {
   padding: 0 40px;
   display: flex;
   flex-direction: column;
-    justify-content: center;
+  justify-content: center;
   align-items: flex-end;
 }
 
@@ -248,7 +246,7 @@ nav button {
   position: absolute;
 }
 
-.mt_fuji h2{
+.mt_fuji h2 {
   margin: 0;
   padding: 0;
   color: var(--white);
@@ -256,7 +254,7 @@ nav button {
   font-weight: 200;
 }
 
-.mt_fuji p{
+.mt_fuji p {
   margin: 0;
   padding: 0;
   color: var(--hero_text_color);
@@ -282,21 +280,21 @@ nav button {
   margin: auto 5px;
 }
 
-.gear_cage{
+.gear_cage {
   height: 540px;
   display: flex;
   background-color: var(--black);
   justify-content: space-between;
 }
 
-.gear_cage_info{
+.gear_cage_info {
   width: 600px;
   height: 315px;
   justify-content: center;
   margin: auto;
 }
 
-.gear_cage_photo{
+.gear_cage_photo {
   width: 720px;
   height: 540px;
   display: flex;
@@ -307,16 +305,17 @@ nav button {
   padding-right: 40px;
 }
 
-.gear_cage h2{
+.gear_cage h2 {
   color: var(--hero_text_color);
   font-weight: 200;
-  }
+}
 
-.gear_cage h3, p{
+.gear_cage h3,
+p {
   color: var(--white);
 }
 
-.gear_cage button{
+.gear_cage button {
   width: 152px;
   height: 42px;
   border-radius: 21px;
@@ -346,7 +345,7 @@ nav button {
 }
 
 
-.monstera{
+.monstera {
   position: relative;
   height: 600px;
   background-image: url("images/monstera.png");
@@ -365,7 +364,7 @@ nav button {
   position: absolute;
 }
 
-.monstera h2{
+.monstera h2 {
   margin: 0;
   padding: 0;
   color: var(--white);
@@ -373,7 +372,7 @@ nav button {
   font-weight: 200;
 }
 
-.monstera p{
+.monstera p {
   margin: 0;
   padding: 0;
   color: var(--hero_text_color);
@@ -399,7 +398,7 @@ nav button {
   margin: auto 5px;
 }
 
-.past_clients{
+.past_clients {
   background-color: var(--black);
   display: flex;
   flex-direction: column;
@@ -407,12 +406,12 @@ nav button {
   height: 500px;
 }
 
-.past_clients_info{
+.past_clients_info {
   margin: auto;
   text-align: center;
 }
 
-.past_clients ul{
+.past_clients ul {
   display: flex;
   align-content: center;
   justify-content: space-evenly;
@@ -426,7 +425,7 @@ nav button {
   align-content: center;
 }
 
-.past_clients_info h2{
+.past_clients_info h2 {
   color: var(--white);
   font-weight: 200;
   font-size: 40px;
@@ -434,7 +433,7 @@ nav button {
   padding: 0;
 }
 
-.past_clients_info h3{
+.past_clients_info h3 {
   color: var(--hero_text_color);
   font-size: 24px;
   margin: 0;
@@ -442,7 +441,7 @@ nav button {
   font-weight: 100;
 }
 
-.himalayas{
+.himalayas {
   position: relative;
   height: 600px;
   background-image: url("images/himalayan.png");
@@ -452,7 +451,7 @@ nav button {
   padding: 0 40px;
   display: flex;
   flex-direction: column;
-    justify-content: center;
+  justify-content: center;
   align-items: flex-end;
 }
 
@@ -461,7 +460,7 @@ nav button {
   position: absolute;
 }
 
-.himalayas h2{
+.himalayas h2 {
   margin: 0;
   padding: 0;
   color: var(--white);
@@ -469,7 +468,7 @@ nav button {
   font-weight: 200;
 }
 
-.himalayas p{
+.himalayas p {
   margin: 0;
   padding: 0;
   color: var(--hero_text_color);
@@ -495,21 +494,21 @@ nav button {
   margin: auto 5px;
 }
 
-.contact_us{
+.contact_us {
   background-color: var(--black);
   height: 415px;
   display: flex;
   align-items: center;
 }
 
-.contact_us_container{
+.contact_us_container {
   width: 600px;
   height: 186px;
   margin: auto;
   text-align: center;
 }
 
-.contact_us h2{
+.contact_us h2 {
   color: var(--white);
   font-size: 40px;
   font-weight: 200;
@@ -517,7 +516,7 @@ nav button {
   padding: 0;
 }
 
-.contact_us h3{
+.contact_us h3 {
   color: var(--hero_text_color);
   font-size: 24px;
   font-weight: 100;
@@ -525,7 +524,7 @@ nav button {
   padding: 0;
 }
 
-.contact_us button{
+.contact_us button {
   width: 152px;
   height: 42px;
   border-radius: 21px;
@@ -536,76 +535,76 @@ nav button {
   cursor: pointer;
 }
 
-footer{
+footer {
   height: 652px;
 }
 
-.footer_main{
+.footer_main {
   font-size: 13px;
   color: var(--hero_text_color);
-  width:460px;
+  width: 460px;
   height: 200px;
   grid-area: box-1;
 }
 
-footer h4{
+footer h4 {
   color: var(--hero_text_color);
   font-size: 14px;
   font-weight: 200;
   margin: 0;
 }
 
-footer h2{
+footer h2 {
   color: var(--white);
   font-size: 14px;
   font-weight: 200;
 }
 
-footer p{
+footer p {
   color: var(--hero_text_color);
   font-size: 13px;
 }
 
-footer ul{
+footer ul {
   margin: 0;
   padding: 0;
 }
 
-footer a{
+footer a {
   font-size: 14px;
   text-decoration: none;
   color: var(--white);
 }
 
-.footer_container{
+.footer_container {
   display: grid;
   grid-template-columns: 460px 221px 221px;
   grid-template-rows: auto;
-  grid-template-areas: 
-  "box-1 box-2 box-3"
-  "box-4 box-4 box-4"
-  "box-5 box-5 box-5";
+  grid-template-areas:
+    "box-1 box-2 box-3"
+    "box-4 box-4 box-4"
+    "box-5 box-5 box-5";
   justify-content: center;
   column-gap: 60px;
 }
 
-.footer_business{
+.footer_business {
   width: 221px;
   height: 200px;
   grid-area: box-2;
 }
 
-.footer_pages{
-  width:221px;
-  height:200px;
+.footer_pages {
+  width: 221px;
+  height: 200px;
   grid-area: box-3;
 }
 
-.footer_container{
+.footer_container {
   display: grid;
 }
 
-.subscribe_form{
+.subscribe_form {
   grid-area: box-4;
   display: flex;
   flex-direction: column;
@@ -616,7 +615,7 @@ footer a{
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 100%; 
+  width: 100%;
 }
 
 .subscribe_content {
@@ -631,7 +630,7 @@ footer a{
   position: relative;
 }
 
-.subscribe_form input{
+.subscribe_form input {
   width: 460px;
   height: 52px;
   grid-column: 1;
@@ -645,7 +644,7 @@ footer a{
 .subscribe_form button {
   grid-column: 1;
   grid-row: 1;
-  justify-self:right;
+  justify-self: right;
   align-self: center;
   position: absolute;
   height: 40px;
@@ -658,7 +657,7 @@ footer a{
 }
 
 
-hr{
+hr {
   color: var(--white);
   flex: 0 0 auto;
   margin: 20px 0;
@@ -666,12 +665,12 @@ hr{
 }
 
 
-.bottom{
+.bottom {
   grid-area: box-5;
   display: flex;
   justify-content: space-between;
 }
 
-.social_media img{
+.social_media img {
   margin: 10px;
 }
